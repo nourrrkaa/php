@@ -1,0 +1,23 @@
+# ============================================================
+# Fleurs & Plantes — Apache Configuration
+# ============================================================
+
+Options -Indexes
+RewriteEngine On
+
+# Redirect to HTTPS (uncomment in production)
+# RewriteCond %{HTTPS} off
+# RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Protect config & includes folders
+RewriteRule ^config/        - [F,L]
+RewriteRule ^includes/      - [F,L]
+RewriteRule ^database/      - [F,L]
+
+# Set default charset
+AddDefaultCharset UTF-8
+
+# PHP settings
+php_value upload_max_filesize 5M
+php_value post_max_size 5M
+php_value max_execution_time 60

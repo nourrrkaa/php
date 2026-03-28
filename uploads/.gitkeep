@@ -1,0 +1,7 @@
+This folder stores uploaded product images.
+
+Allowed formats: JPG, PNG, WEBP
+Max size: 5MB
+
+Do NOT delete this folder. Do NOT commit actual uploaded images to Git.
+Add "uploads/*" and "!uploads/.gitkeep" to your .gitignore.

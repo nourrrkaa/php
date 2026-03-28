@@ -1,0 +1,37 @@
+Cahier des charges projet « PHP, JS »
+
+Equipe :
+Le projet peut être traité en binôme ou plus (max 4).
+Consistance du projet :
+Un site dynamique dont le thème est celui de la maquette réalisée dans votre
+précédent projet (vous être libre d'en choisir un autre si vous voulez).
+· Fonctionnalités côté Utilisateur :
+o S'inscrire (si besoin !)
+o Se connecter
+o Consulter le compte
+o Réserver ou/et commander un produit ou/et un service
+
+· Fonctionnalités côté administration :
+o Gérer les clients (si besoin !)
+o Gérer les produits ou/et les services (un upload est obligatoire)
+o Gérer les réservations ou/et les commandes effectuées
+o Afficher des statistiques
+
+À part l'entité USER
+. Dans le cas d'un travail entre 2 étudiants,
+Il est exigé de présenter un travail d'au minimum 2 entités à gérer.
+. Dans le cas d'un travail entre 3 étudiants,
+Il est exigé de présenter un travail d'au minimum 3 entités à gérer.
+. Dans le cas d'un travail entre 4 étudiants,
+Il est exigé de présenter un travail d'au minimum 4 entités à gérer.
+(à part l'entité USER)
+Remise et validation :
+
+. La validation se fait par demo sur PC durant la dernière semaine du module (sera
+planifiée selon votre emploi du temps)
+. En cas de travail entre 2 ou plusieurs étudiants, chacun est tenu de présenter une partie
+de son travail.
+
+NB :
+
+L'utilisation de git pour vos commit est obligatoire pour chaque personne.

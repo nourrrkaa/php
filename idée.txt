@@ -1,0 +1,47 @@
+ Cahier des charges
+🛍️ Projet : Boutique en ligne de fleurs et plantes
+
+1. 🎯 Contexte et objectif
+Ce projet consiste à développer une application web e-commerce permettant la vente de :
+bouquets de fleurs 💐
+fleurs individuelles 🌸
+bouquets personnalisés 🎨
+plantes d’intérieur 🪴
+L’objectif est de proposer une plateforme simple, moderne et interactive pour faciliter l’achat de produits floraux en ligne.
+
+2. 👥 Utilisateurs cibles
+👤 Clients (utilisateurs du site)
+🛠️ Administrateur (gestion de la boutique)
+ Fonctionnalités principales
+🔹 4.1 Côté client
+🔍 Consulter les produits (bouquets, fleurs, plantes)
+🪴 Voir les détails d’une plante (description, entretien, prix)
+🛒 Ajouter des produits au panier
+✏️ Personnaliser un bouquet (choix des fleurs)
+💳 Passer une commande
+🔐 Créer un compte / se connecter
+
+🔹 4.2 Côté administrateur
+➕ Ajouter / modifier / supprimer des produits
+📦 Gérer les stocks
+📋 Gérer les commandes
+👥 Gérer les utilisateurs
+
+5. 🗄️ Base de données (simplifiée)
+Tables principales :
+utilisateurs (id, nom, email, mot_de_passe)
+produits (id, nom, prix, type, image, stock)
+commandes (id, utilisateur_id, date, total)
+details_commande (id, commande_id, produit_id, quantité)
+👉 Le champ type permet de distinguer :
+bouquet
+fleur
+plante
+🎨 Interface utilisateur
+Pages principales :
+Accueil
+Catalogue produits
+Détail produit
+Panier
+Connexion / Inscription
+
